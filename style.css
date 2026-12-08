@@ -1,0 +1,97 @@
+html, body { 
+	height: 100%; 
+	margin: 0px;
+	padding: 0px;
+}
+
+body{
+
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;    
+	color: #29292B;
+	background: url(images/body_bg.png) repeat-x;
+	background-color: #4B4F5A;
+}
+.head_bg
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;    
+	color: #29292B;
+	background-color: #ffffff;
+	background: url(images/head_bg.png) no-repeat right;
+	height:80px;
+}
+.headbelow_bg
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;    
+	color: #f0f0f0;
+	background-color: #4B4F5A;
+	background: url(images/header_bl.png) repeat-x;
+	height:20px;
+	font-weight:bold;
+}
+.font-white
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;    
+	color: #ffffff;
+}
+a, a:hover {	color: #2DA3C9; }
+
+.linkbutton
+{
+	background: url(images/button.png) no-repeat;
+	height:18px;
+	padding-left:20px;
+	color:#FFFFFF;	
+}
+
+.linkbutton1
+{
+	background: url(images/button1.png) no-repeat;
+	height:18px;
+	padding-left:40px;
+	color:#FFFFFF;	
+}
+.links {
+	font-family: Arial;
+	font-size: 11px;
+	color: #f0f0f0;
+
+	text-decoration: none;
+}
+.links:hover {
+	font-family: Arial;
+	font-size: 11px;
+	color: #ffffff;
+	text-decoration:underline;
+}
+hr {
+	height: 1px;
+	border: 0px;
+	color: #656A76;	
+	background-color: #656A76;
+}
+img { border: 0px; }
+
+
+input, select, textarea {
+	font: normal 11px Arial, Helvetica, sans-serif;
+	padding: 1px 2px;
+	border-width: 1px;
+}
+
+
+.contentheading {
+	font-weight: bold;
+	font-size: 1.4em;
+	color:#2DA3C9;
+}
+.contentheading a {
+	text-decoration: none;
+}
+.contentheading a:hover { 
+	color: #FFF;
+	text-decoration: none; 
+}

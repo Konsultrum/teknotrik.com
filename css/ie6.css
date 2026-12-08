@@ -1,0 +1,30 @@
+/********************************* 
+* DAPILL - NEOJOOMLA! TEMPLATE 
+* 
+* Author : Neojoomla! www.neojoomla.com
+* Copyright © 01.2008
+* 
+* IE 6 STYLES
+**********************************/
+
+
+#templateCustomizer #togglecusto { margin: 0 0 0 45px; }
+
+
+a.skipto {
+	margin: 0 0 0 0.5em;
+}
+
+.mod-2 .floatmodule { 
+	width: 49.9%; 
+}
+.mod-4 .floatmodule { 
+	width: 24.9%; 
+}
+
+
+#content { 
+	margin: 10px 0 10px 4px;
+}
+
+
